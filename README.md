@@ -4,7 +4,7 @@
 
 I'm a final-year B.Tech CSE (AI/ML) student at KIT’s College of Engineering, Kolhapur, graduating in 2027. I like building tools that take a messy, everyday workflow and make it easier to use. For a café, that meant replacing back-and-forth ordering with a QR code. For web research, it meant keeping claims tied to sources so readers can check them.
 
-[LinkedIn](https://www.linkedin.com/in/abhishek-nilkanth-506846212/) · [LeetCode](https://leetcode.com/u/Abhi_Nilkanth/) · [Kaggle](https://www.kaggle.com/abhisheknilkanth)
+[LinkedIn](https://www.linkedin.com/in/abhisheknilkanth/) · [LeetCode](https://leetcode.com/u/Abhi_Nilkanth/) · [Kaggle](https://www.kaggle.com/abhisheknilkanth)
 
 ### Start here
 
