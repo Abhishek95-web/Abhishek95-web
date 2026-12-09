@@ -1,4 +1,4 @@
-![Abhishek Nilkanth · AI and Software Engineering](./profile-banner.svg)
+![Abhishek Nilkanth · AI and Software Engineering](./portfolio-hero.svg)
 
 ## About
 
