@@ -1,53 +1,63 @@
-![Abhishek Nilkanth | Software and AI Engineering](./profile-banner.svg)
+![Abhishek Nilkanth · AI and Software Engineering](./profile-banner.svg)
 
-## About me
+## About
 
-I'm Abhishek, a final-year B.Tech CSE (AI/ML) student at KIT’s College of Engineering, Kolhapur, graduating in 2027. I build AI tools and the software around them. What interests me most is what happens after the model responds: can someone trace a claim back to a source, can an agent hand off to a person, and can the system keep working when several people use it at once?
+I’m a final-year B.Tech CSE (AI/ML) student at KIT’s College of Engineering, Kolhapur, graduating in 2027. I build AI tools and the software around them. I’m most interested in what happens after the model responds: can someone check a source, can an agent hand off to a person, and does the interface keep up?
 
 [LinkedIn](https://www.linkedin.com/in/abhisheknilkanth/) · [LeetCode](https://leetcode.com/u/Abhi_Nilkanth/) · [Kaggle](https://www.kaggle.com/abhisheknilkanth)
 
-## Featured projects
+![Portfolio at a glance: six projects, four public repositories, two in development](./portfolio-index.svg)
 
-### 01 · Scout — Agentic Research System
+## Selected work
 
-**Public repository** · Python, LangGraph, SQLite
+[![01 · Scout — Agentic Research System · Public Repo](./portfolio-01-scout.svg)](https://github.com/Abhishek95-web/Scout-Agentic-Research-System)
 
-Scout turns a query into a research brief by collecting evidence from multiple web sources. Claims retain links to their sources so a reader can check the output rather than take the synthesis on trust.
+Scout gathers evidence from several web sources and produces a research brief. The claims retain links to their sources so readers can check the synthesis.
 
-[View Scout on GitHub](https://github.com/Abhishek95-web/Scout-Agentic-Research-System)
+**Stack:** Python · LangGraph · SQLite · [View repository](https://github.com/Abhishek95-web/Scout-Agentic-Research-System)
 
-### 02 · TalkRound — Real-Time Multi-Agent Discussion Platform
+---
 
-**In development** · FastAPI, React, LangGraph, WebSockets
+![02 · TalkRound — Real-Time Multi-Agent Discussion Platform · In Development](./portfolio-02-talkround.svg)
 
-I built the backend for a group-discussion practice app where AI participants fill empty seats. When a person joins, an AI participant steps aside without restarting the discussion. The engineering challenge was keeping room state and participant handoffs in sync.
+I built the backend for a group-discussion practice app. AI participants fill empty seats, then step aside when people join without restarting the discussion.
 
-### 03 · PlastiDetect — Microplastic Detection
+**Stack:** FastAPI · React · LangGraph · WebSockets · No public repository linked
 
-**Public prototype** · Python, YOLOv8, Streamlit
+---
 
-A computer vision pipeline that detects, classifies, and counts particles in microscope images of water samples. The prototype covers annotation conversion, model training, evaluation, and inference. It is an image-analysis prototype, not a field-validated water test.
+[![03 · PlastiDetect — Microplastic Detection · Public Prototype](./portfolio-03-plastidetect.svg)](https://github.com/Abhishek95-web/PlastiDetect)
 
-[View PlastiDetect on GitHub](https://github.com/Abhishek95-web/PlastiDetect)
+An image-analysis pipeline for detecting, classifying, and counting particles in microscope images of water samples. It covers annotation conversion, model training, evaluation, and inference. It isn’t a field-validated water test.
 
-### 04 · AI-EOS — AI Employee Operating System
+**Stack:** Python · YOLOv8 · Streamlit · [View repository](https://github.com/Abhishek95-web/PlastiDetect)
 
-**Public team prototype** · FastAPI, LangGraph, React, TypeScript, SQLite
+---
 
-Our university team built a multi-agent workspace for exploring sales and inventory questions. Specialist agents gather evidence and propose actions. A person must approve a simulated purchase before it can go ahead; the system does not place real orders.
+[![04 · AI-EOS — AI Employee Operating System · Team Prototype](./portfolio-04-ai-eos.svg)](https://github.com/abhitrambadiya/multi-agent-system)
 
-[View the AI-EOS team repository](https://github.com/abhitrambadiya/multi-agent-system)
+Our university team built a multi-agent workspace for sales and inventory questions. Specialist agents gather evidence and propose actions; a person must approve a simulated purchase. The system does not place real orders.
 
-### 05 · JEEV — Personal AI Agent
+**Stack:** FastAPI · LangGraph · React · TypeScript · SQLite · [View team repository](https://github.com/abhitrambadiya/multi-agent-system)
 
-**In development** · Personal agent prototype
+---
 
-My exploration of a personal AI assistant for everyday tasks and routines. I'm focusing on what makes an assistant useful beyond a single chat, without treating the prototype as a finished product.
+![05 · JEEV — Personal AI Agent · In Development](./portfolio-05-jeev.svg)
 
-### 06 · QR Table Ordering System
+A personal assistant prototype for everyday tasks and routines. I’m exploring what makes an assistant useful across more than one conversation.
 
-**Deployed on Render** · Next.js, TypeScript, Prisma, PostgreSQL
+**Status:** In development · No public repository linked
 
-I built and deployed a full-stack café ordering app. Table QR codes open the menu and let customers place orders. The backend separates public ordering REST APIs from staff controls, validates orders on the server, stores menus and order state in PostgreSQL, and pushes live kitchen updates using server-sent events.
+---
 
-[View the QR Table Ordering System on GitHub](https://github.com/Abhishek95-web/QR-Ordering-system-)
+[![06 · QR Table Ordering System — Full-stack software · Café ordering · Deployed On Render](./portfolio-06-qr.svg)](https://github.com/Abhishek95-web/QR-Ordering-system-)
+
+I built and deployed a café ordering app with table-specific QR menus and separate REST APIs for customer ordering and staff controls. The backend validates orders, keeps menu and order state in PostgreSQL, and pushes live kitchen updates with server-sent events.
+
+**Stack:** Next.js · TypeScript · Prisma · PostgreSQL · [View repository](https://github.com/Abhishek95-web/QR-Ordering-system-)
+
+## Tools I reach for
+
+![Python, TypeScript, FastAPI, LangGraph, PostgreSQL](./portfolio-stack.svg)
+
+I also use Java, React, Next.js, and SQLite, depending on the project.
