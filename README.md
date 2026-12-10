@@ -1,4 +1,4 @@
-![Abhishek Nilkanth | AI and software engineering](portfolio-hero.svg)
+![Abhishek Nilkanth | AI and software engineering](hero.svg)
 
 I'm a final-year B.Tech student in Computer Science and Engineering (AI & ML) at KIT's College of Engineering, Kolhapur, graduating in 2027. I build AI tools that make their outputs easier to verify, and I like taking software all the way from an API to a working app.
 
