@@ -44,8 +44,9 @@ I built and deployed this café ordering app on Render. The backend separates cu
 
 ## Technical skills
 
-- **Languages:** Python, TypeScript, JavaScript, SQL, Java, C++
-- **Backend and web:** FastAPI, REST APIs, WebSockets, React, Next.js, PostgreSQL, SQLite
+- **Programming languages:** Python, Java, C++, C, JavaScript
+- **Backend and web:** FastAPI, REST APIs, WebSockets, React, Next.js
+- **Databases:** PostgreSQL, SQLite
 - **Applied AI:** LangGraph, tool calling, retrieval-augmented generation, YOLOv8, OpenCV
 - **Development and deployment:** Git, Linux, Docker, Jenkins, pytest, Render
 
