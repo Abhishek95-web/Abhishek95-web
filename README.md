@@ -1,63 +1,61 @@
-![Abhishek Nilkanth · AI and Software Engineering](./portfolio-hero.svg)
+![Abhishek Nilkanth | AI and software engineering](portfolio-hero.svg)
 
-## About
-
-I’m a final-year B.Tech CSE (AI/ML) student at KIT’s College of Engineering, Kolhapur, graduating in 2027. I build AI tools and the software around them. I’m most interested in what happens after the model responds: can someone check a source, can an agent hand off to a person, and does the interface keep up?
+I'm a final-year B.Tech student in Computer Science and Engineering (AI & ML) at KIT's College of Engineering, Kolhapur, graduating in 2027. I build AI tools that make their outputs easier to verify, and I like taking software all the way from an API to a working app.
 
 [LinkedIn](https://www.linkedin.com/in/abhisheknilkanth/) · [LeetCode](https://leetcode.com/u/Abhi_Nilkanth/) · [Kaggle](https://www.kaggle.com/abhisheknilkanth)
 
-![Portfolio at a glance: six projects, four public repositories, two in development](./portfolio-index.svg)
+## Selected projects
 
-## Selected work
+### 1. Scout — Agentic Research System
 
-[![01 · Scout — Agentic Research System · Public Repo](./portfolio-01-scout.svg)](https://github.com/Abhishek95-web/Scout-Agentic-Research-System)
+Researches questions across multiple web sources and produces structured briefs with links back to the evidence for each claim.
 
-Scout gathers evidence from several web sources and produces a research brief. The claims retain links to their sources so readers can check the synthesis.
+**Stack:** Python, LangGraph, SQLite, Tavily · [Scout repository](https://github.com/Abhishek95-web/Scout-Agentic-Research-System)
 
-**Stack:** Python · LangGraph · SQLite · [View repository](https://github.com/Abhishek95-web/Scout-Agentic-Research-System)
+### 2. TalkRound — Real-Time Multi-Agent Discussion Platform
 
----
+A group discussion app where AI participants make room when human users join. I built the FastAPI backend and designed the handoff between AI and human participants.
 
-![02 · TalkRound — Real-Time Multi-Agent Discussion Platform · In Development](./portfolio-02-talkround.svg)
+**Stack:** FastAPI, WebSockets, React, LangGraph · **In development**
 
-I built the backend for a group-discussion practice app. AI participants fill empty seats, then step aside when people join without restarting the discussion.
+### 3. PlastiDetect — Microplastic Detection
 
-**Stack:** FastAPI · React · LangGraph · WebSockets · No public repository linked
+A computer vision prototype that detects, classifies, and counts candidate microplastic particles in microscope images. It is not a field-validated water test.
 
----
+**Stack:** Python, YOLOv8, OpenCV, Streamlit · [PlastiDetect repository](https://github.com/Abhishek95-web/PlastiDetect)
 
-[![03 · PlastiDetect — Microplastic Detection · Public Prototype](./portfolio-03-plastidetect.svg)](https://github.com/Abhishek95-web/PlastiDetect)
+### 4. AI-EOS — AI Employee Operating System
 
-An image-analysis pipeline for detecting, classifying, and counting particles in microscope images of water samples. It covers annotation conversion, model training, evaluation, and inference. It isn’t a field-validated water test.
+A university team prototype that assigns sales and inventory questions to specialist agents. Proposed purchases require human approval and remain simulated.
 
-**Stack:** Python · YOLOv8 · Streamlit · [View repository](https://github.com/Abhishek95-web/PlastiDetect)
+**Stack:** FastAPI, LangGraph, React, TypeScript, SQLite · [AI-EOS team repository](https://github.com/abhitrambadiya/multi-agent-system)
 
----
+### 5. JEEV — Personal AI Agent
 
-[![04 · AI-EOS — AI Employee Operating System · Team Prototype](./portfolio-04-ai-eos.svg)](https://github.com/abhitrambadiya/multi-agent-system)
+An early personal assistant prototype focused on carrying useful context across conversations.
 
-Our university team built a multi-agent workspace for sales and inventory questions. Specialist agents gather evidence and propose actions; a person must approve a simulated purchase. The system does not place real orders.
+**In development**
 
-**Stack:** FastAPI · LangGraph · React · TypeScript · SQLite · [View team repository](https://github.com/abhitrambadiya/multi-agent-system)
+### 6. QR Table Ordering System
 
----
+I built and deployed this café ordering app on Render. The backend separates customer ordering from staff controls through REST APIs, validates orders on the server, and streams live kitchen updates with server-sent events. PostgreSQL stores menus and orders.
 
-![05 · JEEV — Personal AI Agent · In Development](./portfolio-05-jeev.svg)
+**Stack:** Next.js, TypeScript, Prisma, PostgreSQL · [QR Ordering repository](https://github.com/Abhishek95-web/QR-Ordering-system-)
 
-A personal assistant prototype for everyday tasks and routines. I’m exploring what makes an assistant useful across more than one conversation.
+## Technical skills
 
-**Status:** In development · No public repository linked
+- **Languages:** Python, TypeScript, JavaScript, SQL, Java, C++
+- **Backend and web:** FastAPI, REST APIs, WebSockets, React, Next.js, PostgreSQL, SQLite
+- **Applied AI:** LangGraph, tool calling, retrieval-augmented generation, YOLOv8, OpenCV
+- **Development and deployment:** Git, Linux, Docker, Jenkins, pytest, Render
 
----
+## Current interests and ongoing work
 
-[![06 · QR Table Ordering System — Full-stack software · Café ordering · Deployed On Render](./portfolio-06-qr.svg)](https://github.com/Abhishek95-web/QR-Ordering-system-)
+I'm working on a personal AI assistant and a reading app for the Bhagavad Gita. I'm especially interested in how assistants keep useful context over time and how we can test whether their answers are reliable.
 
-I built and deployed a café ordering app with table-specific QR menus and separate REST APIs for customer ordering and staff controls. The backend validates orders, keeps menu and order state in PostgreSQL, and pushes live kitchen updates with server-sent events.
+## Achievements and certifications
 
-**Stack:** Next.js · TypeScript · Prisma · PostgreSQL · [View repository](https://github.com/Abhishek95-web/QR-Ordering-system-)
-
-## Tools I reach for
-
-![Python, TypeScript, FastAPI, LangGraph, PostgreSQL](./portfolio-stack.svg)
-
-I also use Java, React, Next.js, and SQLite, depending on the project.
+- Google DeepMind AI Research Foundations
+- Google Cloud Generative AI
+- Google × Kaggle 5-Day AI Agents Intensive
+- Solved 100 problems on LeetCode
